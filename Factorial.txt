@@ -1,0 +1,8 @@
+a!localVariables(
+  local!factorial: if(
+    ri!num <= 1,
+    1,
+    product(enumerate(ri!num) + 1)
+  ),
+  local!factorial
+)
